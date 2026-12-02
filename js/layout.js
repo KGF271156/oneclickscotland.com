@@ -106,7 +106,7 @@
   if (s) s.insertAdjacentHTML('beforebegin', headerHTML());
   wire();
   onReady(function () {
-    mountFooter(); addFlags();
+    mountFooter(); (function () { var s = document.createElement('script'); s.src = ROOT + 'js/newsletter.js'; document.body.appendChild(s); })(); addFlags();
     // region and news pages draw their banner after load: give it the flag too
     new MutationObserver(function () { addFlags(); }).observe(document.body, { childList: true, subtree: true });
   });
