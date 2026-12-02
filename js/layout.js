@@ -47,7 +47,7 @@
       '</div>' +
       '<button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>' +
       '</div>' +
-      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '</nav>' +
+      '<nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">' + links() + '<a href="' + ROOT + 'noticeboard.html"' + (/noticeboard\.html$/.test(here) ? ' class="is-active" aria-current="page"' : '') + '>' + 'Notice Board' + '</a>' + '</nav>' +
       '</header>';
   }
   function footerHTML() {
@@ -56,7 +56,7 @@
       '<div class="footer-brand"><a href="' + ROOT + 'index.html" class="logo"><span class="mark"></span> OneClick Scotland</a>' +
       '<p>A live digital window into every council area, town and community of Scotland, and the Scots abroad.</p></div>' +
       '<div><h5>Explore</h5><ul><li><a href="' + ROOT + 'regions/index.html">Council areas</a></li><li><a href="' + ROOT + 'news.html">News</a></li><li><a href="' + ROOT + 'live-scotland.html">Live Scotland</a></li></ul></div>' +
-      '<div><h5>Scotland Abroad</h5><ul><li><a href="' + ROOT + 'culture.html">Culture</a></li><li><a href="' + ROOT + 'communities.html">Communities</a></li><li><a href="' + ROOT + 'events.html">Events</a></li></ul></div>' +
+      '<div><h5>Scotland Abroad</h5><ul><li><a href="' + ROOT + 'culture.html">Culture</a></li><li><a href="' + ROOT + 'communities.html">Communities</a></li><li><a href="' + ROOT + 'noticeboard.html">Notice Board</a></li><li><a href="' + ROOT + 'events.html">Events</a></li></ul></div>' +
       '<div><h5>Discover</h5><ul><li><a href="' + ROOT + 'clans.html">Clans &amp; Tartan</a></li><li><a href="' + ROOT + 'whisky.html">Whisky</a></li><li><a href="' + ROOT + 'sport.html">Sport</a></li><li><a href="' + ROOT + 'visit-scotland.html">Visit Scotland</a></li></ul></div>' +
       '</div>' +
       '<div class="footer-bottom"><span>&copy; ' + new Date().getFullYear() + ' OneClick Scotland · <a href="mailto:info@oneclickscotland.com">info@oneclickscotland.com</a> · <a href="https://one-click-world.com" target="_blank" rel="noopener">Part of OneClick World</a></span>' +
