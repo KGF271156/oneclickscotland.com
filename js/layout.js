@@ -42,8 +42,7 @@
       '<a href="' + ROOT + 'index.html" class="logo"><span class="mark"></span> OneClick Scotland</a>' +
       '<nav class="main-nav" aria-label="Main">' + links() + '</nav>' +
       '<div class="header-actions">' +
-      '<a href="' + ROOT + 'index.html#join" class="btn btn-outline">Sign in</a>' +
-      '<a href="' + ROOT + 'index.html#join" class="btn btn-primary">Create my Scotland</a>' +
+      '<a href="' + ROOT + 'noticeboard.html" class="btn btn-primary">' + 'Notice Board' + '</a>' +
       '</div>' +
       '<button class="nav-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-nav">&#9776;</button>' +
       '</div>' +
